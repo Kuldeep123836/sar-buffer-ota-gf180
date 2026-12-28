@@ -1,0 +1,13 @@
+== netlists
+-rw-r--r-- 1 vlsi vlsi 5260 2026-12-27 16:28 sim/sar_ota_tb.spice
+-rw-r--r-- 1 vlsi vlsi 4496 2026-12-27 16:29 sim/sar_ota_tb_cmrr.spice
+-rw-r--r-- 1 vlsi vlsi 4708 2026-12-27 16:29 sim/sar_ota_tb_loop.spice
+-rw-r--r-- 1 vlsi vlsi 4552 2026-12-27 16:29 sim/sar_ota_tb_psrr.spice
+== DRC
+27-Dec-2026 16:30:00 | INFO    | Klayout DRC run is clean. GDS has no DRC violations.
+== antenna errors
+0
+== devices in the schematic
+16
+== LVS
+2026-12-27 16:30:05 +0000: Memory Usage (1146784K) : INFO : Congratulations! Netlists match.

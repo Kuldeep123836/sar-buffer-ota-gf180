@@ -1,0 +1,17 @@
+dc_gain             =  9.345399e+01
+unity_gain_freq     =  2.043024e+07
+phase_margin        =  7.626437e+01
+gain_at_0deg        =  -2.870551e+01
+err_max             =  -5.662974e-02 at=  8.000000e-01
+err_min             =  -6.717676e-02 at=  2.000000e-01
+error_change_lsb = 2.160035e-02
+power_max_uw        =  4.670593e+02 at=  2.000000e-01
+v_high              =  2.199940e+00
+v_low               =  1.999328e-01
+t_up                =  2.205180e-07
+t_down              =  1.131636e-06
+t_ramp              =  7.475636e-08 targ=  1.485091e-07 trig=  7.375277e-08
+settle_rise_ns = 1.705180e+02
+settle_fall_ns = 8.063600e+01
+slew_rise = 1.605215e+01
+noise_uv = 1.082911e+02

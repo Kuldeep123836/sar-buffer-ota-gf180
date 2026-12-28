@@ -1,0 +1,19 @@
+# Netlists Xschem generates from .sch files
+sim/*.spice
+
+# Raw waveform dumps
+*.raw
+
+# Tool and editor backups
+*.bak*
+
+# Python
+__pycache__/
+
+layout/drc/
+layout/lvs/
+layout/pex/*.ext
+
+layout/*.cdl
+layout/pex/
+*Zone.Identifier

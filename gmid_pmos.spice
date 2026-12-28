@@ -1,0 +1,30 @@
+* gm/ID characterisation - PMOS 3.3V, VSD = 1.65 V, VBS = 0, W = 10 um
+.include /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/design.ngspice
+.lib /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
+
+.param LEN=0.5u
+
+VDD vdd 0 3.3
+XM1 d g vdd vdd pfet_03v3 W=10u L={LEN}
+VD d 0 1.65
+VG g 0 3.3
+
+.control
+set wr_singlescale
+set wr_vecnames
+foreach len 0280n 0500n 1000n 2000n 4000n
+  alterparam LEN=$len
+  reset
+  save @m.xm1.m0[gm] @m.xm1.m0[id] @m.xm1.m0[gds] @m.xm1.m0[cgg]
++      @m.xm1.m0[vdsat] @m.xm1.m0[vth]
+  dc VG 3.3 0 -0.01
+  let gm    = @m.xm1.m0[gm]
+  let id    = @m.xm1.m0[id]
+  let gds   = @m.xm1.m0[gds]
+  let cgg   = @m.xm1.m0[cgg]
+  let vdsat = @m.xm1.m0[vdsat]
+  let vth   = @m.xm1.m0[vth]
+  wrdata pmos_L$len gm id gds cgg vdsat vth
+end
+quit
+.endc

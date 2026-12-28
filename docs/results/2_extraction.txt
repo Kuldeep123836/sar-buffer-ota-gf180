@@ -1,0 +1,47 @@
+-rw-r--r-- 1 vlsi vlsi 8431 2026-12-27 16:31 layout/pex/sar_ota_pex.spice
+.subckt sar_ota_pex vdd vb5 vim vip vss vb7 out
+devices: 77
+capacitors: 42
+== capacitors in fF
+  129.32  vdd - vss
+   47.93  tail - vss
+   18.33  vdd - vb5
+   18.08  n1 - vss
+   14.76  tail - vdd
+   12.81  out - vss
+   12.59  tail - vb5
+    9.08  nd - vss
+    7.45  tail - vim
+    6.26  vdd - vb7
+    5.76  nz - vss
+    5.00  vb7 - out
+    4.96  tail - vip
+    4.24  nd - n1
+    4.17  tail - nd
+    4.00  n1 - vip
+    3.73  vdd - out
+    3.16  tail - n1
+    2.63  n1 - out
+    2.42  n1 - nz
+    1.72  nd - vim
+    0.72  vip - vss
+    0.72  vim - vip
+    0.68  vb7 - vss
+    0.65  nd - vip
+    0.62  vb5 - vss
+    0.61  vim - vss
+    0.43  nz - out
+    0.28  n1 - vim
+    0.18  nz - vdd
+    0.15  n1 - vdd
+    0.11  nz - vb7
+    0.10  n1 - vb7
+    0.09  tail - out
+    0.08  vdd - vim
+    0.07  vb5 - vim
+    0.03  tail - nz
+    0.02  nz - vb5
+    0.01  vb5 - vip
+    0.01  vb5 - out
+    0.01  n1 - vb5
+    0.00  vdd - vip

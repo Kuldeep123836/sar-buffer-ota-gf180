@@ -1,0 +1,21 @@
+135 cases, 135 finished, 0 failed to run
+
+Parameter                               limit     worst          worst case
+DC gain, mid input (dB)                >=78.3     91.79  pass    fs, 125 C, 3.135 V, Cc/Rz ss
+Unity-gain frequency (MHz)              >=7.2     14.66  pass    ss, 125 C, 3.135 V, Cc/Rz ss
+Phase margin (deg)                     >=55.0     64.90  pass    sf, 125 C, 3.135 V, Cc/Rz ff
+Settling, rising step (ns)            <=300.0    172.22  pass    ss, 125 C, 3.135 V, Cc/Rz ss
+Settling, falling step (ns)           <=300.0    100.48  pass    fs, 125 C, 3.465 V, Cc/Rz ss
+Noise (uV rms)                        <=141.0    135.40  pass    ss, 125 C, 3.465 V, Cc/Rz ff
+Power, largest (uW)                   <=500.0    493.43  pass    ff, 125 C, 3.465 V, Cc/Rz typical
+
+Reported only
+Error change, 0.3 to 1.9 V (LSB)                   1.11          sf, 125 C, 3.465 V, Cc/Rz ff
+Lowest tail current (uA)                          40.77          ss, -40 C, 3.135 V, Cc/Rz ss
+Slew, rising (V/us)                               14.04          ss, -40 C, 3.135 V, Cc/Rz ss
+Slew, falling (V/us)                              21.76          ff, 125 C, 3.465 V, Cc/Rz ss
+Overshoot, rising step (mV)                        9.08          sf, 125 C, 3.465 V, Cc/Rz ff
+Undershoot, falling step (mV)                     14.12          sf, 125 C, 3.135 V, Cc/Rz ff
+Gain margin (dB)                                  18.41          ss, 125 C, 3.135 V, Cc/Rz ff
+DC gain at 0.3 V input (dB)                       66.29          sf, 125 C, 3.465 V, Cc/Rz ss
+DC gain at 1.9 V input (dB)                       91.92          fs, 125 C, 3.135 V, Cc/Rz ss

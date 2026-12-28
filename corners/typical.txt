@@ -1,0 +1,24 @@
+1 cases, 1 finished, 0 failed to run
+
+Parameter                               limit     worst          worst case
+DC gain, mid input (dB)                >=84.0     93.45  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Unity-gain frequency (MHz)             >=15.0     20.43  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Phase margin (deg)                     >=60.0     76.26  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Settling, rising step (ns)            <=300.0    170.56  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Settling, falling step (ns)           <=300.0     80.64  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Slew, rising (V/us)                    >=22.2     16.05  1 MISS  typical, 27 C, 3.3 V, Cc/Rz typical
+Noise (uV rms)                        <=141.0    108.29  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Error change over range (LSB)           <=1.0      0.02  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+Power, largest (uW)                   <=500.0    467.06  pass    typical, 27 C, 3.3 V, Cc/Rz typical
+
+Reported only
+Lowest tail current (uA)                          41.47          typical, 27 C, 3.3 V, Cc/Rz typical
+Slew, falling (V/us)                              30.93          typical, 27 C, 3.3 V, Cc/Rz typical
+Overshoot, rising step (mV)                        0.00          typical, 27 C, 3.3 V, Cc/Rz typical
+Undershoot, falling step (mV)                      0.00          typical, 27 C, 3.3 V, Cc/Rz typical
+Gain margin (dB)                                  28.71          typical, 27 C, 3.3 V, Cc/Rz typical
+DC gain at 0.2 V input (dB)                       70.88          typical, 27 C, 3.3 V, Cc/Rz typical
+DC gain at 2.2 V input (dB)                       93.58          typical, 27 C, 3.3 V, Cc/Rz typical
+
+Cases that miss a limit or did not run
+  typical, 27 C, 3.3 V, Cc/Rz typical: slew_rise

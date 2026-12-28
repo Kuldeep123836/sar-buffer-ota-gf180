@@ -1,0 +1,13 @@
+result                  schematic       layout
+dc_gain                    93.454       93.335
+unity_gain_freq         2.043e+07   2.0226e+07
+phase_margin               76.264       74.345
+gain_at_0deg              -28.706      -25.911
+err_max                  -0.05663    -0.064737
+err_min                 -0.067177    -0.082717
+error_change_lsb           0.0216     0.036823
+power_max_uw               467.06       463.39
+settle_rise_ns             170.52       187.96
+settle_fall_ns             80.636       82.923
+slew_rise                  16.052       14.449
+noise_uv                   108.29       109.22

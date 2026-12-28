@@ -1,0 +1,12 @@
+== schematic
+average = 4.789055e-02
+sigma = 1.426557e+00
+lowest = -4.05010e+00
+highest = 3.428870e+00
+200
+== layout
+average = -7.98098e-02
+sigma = 1.460466e+00
+lowest = -4.07136e+00
+highest = 3.386960e+00
+200
