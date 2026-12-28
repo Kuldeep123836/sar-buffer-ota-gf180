@@ -8,7 +8,7 @@ The full flow was done with open-source tools: sizing with gm/ID tables,
 135 corner cases, Monte Carlo, layout, DRC, LVS, parasitic extraction and
 post-layout simulation.
 
-![Layout of the OTA](docs/plots/layout.png)
+![Layout of the OTA](docs/plots/klayout_layout.png)
 
 ## Results
 
@@ -53,7 +53,22 @@ with its dummy devices.
 
 ## Circuit
 
-![Circuit diagram](docs/plots/schematic.png)
+The OTA in Xschem, `sar_ota.sch`. XMD1 to XMD5 are the dummy transistors of the
+layout.
+
+![sar_ota.sch in Xschem](docs/plots/xschem_schematic.png)
+
+Its symbol, `sar_ota.sym`:
+
+<img src="docs/plots/xschem_symbol.png" alt="sar_ota.sym in Xschem" width="450">
+
+Main testbench, `sar_ota_tb.sch`: error, step response, noise and power.
+
+<img src="docs/plots/xschem_testbench.png" alt="sar_ota_tb.sch in Xschem" width="700">
+
+Loop testbench, `sar_ota_tb_loop.sch`: loop gain and phase margin.
+
+<img src="docs/plots/xschem_testbench_loop.png" alt="sar_ota_tb_loop.sch in Xschem" width="700">
 
 ## Documents
 
@@ -77,6 +92,20 @@ with its dummy devices.
 
 The PDK is expected in `~/.volare`. The scripts need Python 3 with numpy,
 matplotlib, klayout and docopt.
+
+## How to open the files
+
+Get the files with **Code > Download ZIP**, or with
+
+```
+git clone https://github.com/Kuldeep123836/sar-buffer-ota-gf180.git
+```
+
+- **Layout:** open `layout/sar_ota_full.gds` in KLayout. This works without the
+  PDK. The PDK only adds the layer names and colours.
+  If you see only empty boxes, choose Display > Full Hierarchy.
+- **Schematic:** Xschem needs the PDK, because the transistor symbols are in it.
+  Do step 1 below, then run `xschem sar_ota.sch` in the project folder.
 
 ## How to run it
 

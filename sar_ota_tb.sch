@@ -26,7 +26,7 @@ value=2p
 footprint=1206
 device="ceramic capacitor"}
 C {devices/gnd.sym} 170 110 0 0 {name=l4 lab=0}
-C {devices/code_shown.sym} -230 -500 0 0 {name=s1 only_toplevel=false value=".include /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/design.ngspice
+C {devices/code_shown.sym} -230 -740 0 0 {name=s1 only_toplevel=false value=".include /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/design.ngspice
 .lib /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/sm141064.ngspice typical
 .lib /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/sm141064.ngspice mimcap_typical
 .lib /home/vlsi/.volare/gf180mcuD/libs.tech/ngspice/sm141064.ngspice res_typical
